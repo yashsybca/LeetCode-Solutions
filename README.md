@@ -1,5 +1,5 @@
 # LeetCode-Solutions
-My JavaScript and DSA problem-solving journey
+My DSA problem-solving journey
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
